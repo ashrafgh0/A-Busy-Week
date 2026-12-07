@@ -1,0 +1,85 @@
+MESSAGE 1
+- Tool used: Chatgpt
+- Original prompt: write me an email for my boss
+- Result: ChatGPT asked me to clarify what I wanted to tell my boss so it could write a professional email with a suitable subject.
+
+
+- Improved prompt: First I give Chatgpt the scenario then ask, "Give me the result in a code block ask Marek, your manager, how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…);"
+
+- Result:
+Subject: Questions About the Move to Magrathea
+
+Hi Marek,
+
+I wanted to ask about the upcoming move of Lumio's headquarters to Magrathea.
+Could you please clarify the exact moving date and time, what each employee needs to prepare, and whether the company will cover moving expenses and transportation?
+It would also be helpful to know how the move will affect our work schedule and whether there are any important arrangements we should make in advance.
+Thanks for your help!
+
+Best regards,
+Project Manager
+
+
+
+- What made the difference: The improved prompt provided specific context, a clear purpose, and detailed questions, allowing ChatGPT to write a relevant and focused email instead of asking for clarification.
+
+
+----------------------------------------------------------------------
+MESSAGE 2
+- Tool used:Chatgpt 
+- Original prompt: dinner idea
+- Result: He suggested a crispy chicken rice bowl with seasoned rice, fries or fresh salad, and garlic mayo or spicy sauce. It’s an easy, delicious, and filling dinner idea.
+
+
+- Improved prompt: First I give Chatgpt the scenario then ask,
+"a meal for your household of 4, including 2 children, quick to make between two moving
+boxes;"
+
+
+- Result: 
+A good option is a quick one-pot chicken and tomato pasta for your family of four.
+
+Ingredients:
+- 300g pasta
+- 2 chicken breasts, cut into small pieces
+- 1 can of tomato sauce
+- 1 small onion
+- Olive oil, salt, and Italian seasoning
+- Grated cheese (optional)
+
+Preparation:
+1. Cook the chicken with olive oil and onion for 5–7 minutes.
+2. Add tomato sauce, pasta, and enough water to cook the pasta.
+3. Simmer until the pasta is cooked and the sauce thickens.
+4. Add cheese if desired and serve.
+
+It takes around 20–25 minutes, uses one pot, is family-friendly, and saves time and effort while you're busy packing for the move.
+
+
+
+- What made the difference: 
+The improved prompt provided information about the family size, children's ages, and limited cooking time, allowing ChatGPT to suggest a practical, quick, and family-friendly meal that fits the moving situation.
+
+
+----------------------------------------------------------------------
+MESSAGE 3
+- Tool used:Chatgpt
+- Original prompt: explain pensions
+- Result: A pension is money you receive regularly after retirement, funded through contributions from employees and employers during working years. It provides financial support for living expenses when you are no longer earning a salary.
+
+
+- Improved prompt: First I give Chatgpt the scenario then ask, "explain them simply to your 9-year-old, who is asking you why their grandmother"
+
+
+- Result:
+A pension is money that someone receives regularly after they stop working because they have become older or retired.
+
+Think of it like this: When Grandma was younger, she worked and earned money. During those years, some money was saved for her future. Now that she has stopped working, she receives money from her pension to help pay for food, bills, and other things she needs.
+
+So even though Grandma doesn't go to work anymore, she still has money to help her live comfortably. It's a way of thanking and supporting people after many years of working!
+
+
+- What made the difference: The improved prompt explained who the audience was and provided a real-life situation, allowing ChatGPT to use simpler language, relatable examples, and a child-friendly explanation.
+
+
